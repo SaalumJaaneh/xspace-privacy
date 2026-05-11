@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de Confidentialité — XAM SPACE</title>
+  <style>
+    :root {
+      --bg: #0a0e1a;
+      --surface: #111827;
+      --border: #1e2d4a;
+      --primary: #4fc3f7;
+      --text: #e8eaf6;
+      --muted: #8899b4;
+      --accent: #7c4dff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #0d1b2e 0%, #1a1040 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    .logo {
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: var(--primary);
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    section { margin-bottom: 40px; }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 10px; color: var(--text); }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th {
+      background: var(--surface);
+      color: var(--primary);
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    ul li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: rgba(79, 195, 247, 0.1);
+      border: 1px solid rgba(79, 195, 247, 0.25);
+      color: var(--primary);
+      border-radius: 20px;
+      padding: 3px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+    .contact-box a {
+      font-weight: 600;
+      font-size: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .stars {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: -1;
+      overflow: hidden;
+    }
+    .star {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      opacity: 0;
+      animation: twinkle var(--d) ease-in-out infinite;
+      animation-delay: var(--delay);
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0; }
+      50% { opacity: var(--op); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<header>
+  <div class="logo">🔭 XAM SPACE</div>
+  <h1>Politique de Confidentialité</h1>
+  <p class="updated">Dernière mise à jour : 8 mai 2026</p>
+</header>
+
+<main>
+
+  <section>
+    <div class="badge">En bref</div>
+    <p>XAM SPACE ne collecte aucun compte utilisateur, ne vend aucune donnée et ne transmet aucune information personnelle à des fins publicitaires. Votre localisation est utilisée uniquement pour les fonctions astronomiques et météo, jamais stockée sur nos serveurs.</p>
+  </section>
+
+  <section>
+    <h2>1. Données collectées et utilisées</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Donnée</th>
+          <th>Usage</th>
+          <th>Stockage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Localisation GPS</td>
+          <td>Météo locale, horaires solaires, conditions d'observation</td>
+          <td>Uniquement sur votre appareil</td>
+        </tr>
+        <tr>
+          <td>Caméra</td>
+          <td>Mode Réalité Augmentée — identification d'astres en temps réel</td>
+          <td>Jamais enregistrée ni transmise</td>
+        </tr>
+        <tr>
+          <td>Préférences utilisateur</td>
+          <td>Langue, signe zodiacal, favoris, scores de quiz</td>
+          <td>Uniquement sur votre appareil</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Aucune donnée n'est associée à une identité, un compte ou un profil personnel.</p>
+  </section>
+
+  <section>
+    <h2>2. Services tiers</h2>
+    <p>Pour certaines fonctionnalités, l'application contacte des services externes qui reçoivent votre position approximative (latitude/longitude) :</p>
+    <ul>
+      <li>
+        <strong>Open-Meteo</strong> — prévisions météo locales<br>
+        <a href="https://open-meteo.com/en/terms" target="_blank">open-meteo.com/en/terms</a>
+      </li>
+      <li>
+        <strong>OpenStreetMap / Nominatim</strong> — nom de la localité<br>
+        <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank">osmfoundation.org/wiki/Privacy_Policy</a>
+      </li>
+      <li>
+        <strong>Wikimedia Commons</strong> — images des monuments (aucune donnée de position transmise)
+      </li>
+    </ul>
+    <p>Ces services ne reçoivent aucune information permettant de vous identifier personnellement.</p>
+  </section>
+
+  <section>
+    <h2>3. Permissions requises</h2>
+    <ul>
+      <li><strong>Localisation</strong> — pour afficher la météo et les conditions d'observation à votre position. Vous pouvez refuser cette permission ; l'app fonctionnera sans les données localisées.</li>
+      <li><strong>Caméra</strong> — pour le mode Réalité Augmentée uniquement. Les images ne sont jamais sauvegardées ni envoyées.</li>
+      <li><strong>Notifications</strong> — pour les alertes d'événements astronomiques (éclipses, passage ISS, pluies de météorites). Vous pouvez les désactiver à tout moment dans les paramètres.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Protection des mineurs</h2>
+    <p>XAM SPACE ne collecte sciemment aucune donnée sur des enfants de moins de 13 ans et ne cible pas ce public.</p>
+  </section>
+
+  <section>
+    <h2>5. Sécurité</h2>
+    <p>Toutes les communications avec les services tiers utilisent le protocole HTTPS. Aucune donnée sensible n'est transmise en clair.</p>
+  </section>
+
+  <section>
+    <h2>6. Modifications</h2>
+    <p>Cette politique peut être mise à jour pour refléter les évolutions de l'application. La date en haut de cette page indique la version en vigueur. Les modifications importantes vous seront notifiées via l'application.</p>
+  </section>
+
+  <section>
+    <h2>7. Contact</h2>
+    <p>Pour toute question concernant cette politique de confidentialité :</p>
+    <div class="contact-box">
+      <a href="mailto:saalumsaalum@gmail.com">saalumsaalum@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 XAM SPACE — Explorez l'infini
+</footer>
+
+<script>
+  // Subtle star background
+  const container = document.getElementById('stars');
+  for (let i = 0; i < 60; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 2 + 0.5;
+    s.style.cssText = `
+      width:${size}px; height:${size}px;
+      top:${Math.random()*100}%;
+      left:${Math.random()*100}%;
+      --d:${(Math.random()*4+3).toFixed(1)}s;
+      --delay:${(Math.random()*5).toFixed(1)}s;
+      --op:${(Math.random()*0.5+0.2).toFixed(2)};
+    `;
+    container.appendChild(s);
+  }
+</script>
+
+</body>
+</html>
